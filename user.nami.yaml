@@ -1,0 +1,6 @@
+cleanup: 7d
+
+packages:
+  - ./apps
+  - ./dev
+  - ./shell

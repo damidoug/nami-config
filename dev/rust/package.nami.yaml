@@ -1,0 +1,49 @@
+packages:
+  - nixpkgs:rustup
+  - nixpkgs:cargo-nextest
+
+files:
+  ~/.config/zed/settings.json:
+    languages:
+      Rust:
+        code_actions_on_format:
+          source.fixAll.rust-analyzer: true
+          source.organizeImports.rust-analyzer: true
+        formatter:
+          language_server:
+            name: rust-analyzer
+        preferred_line_length: 100
+    lsp:
+      rust-analyzer:
+        initialization_options:
+          check:
+            command: clippy
+
+  ~/.agents/rules/rust.md: |
+    ---
+    trigger: glob
+    globs: "**/*.rs, **/Cargo.toml"
+    description: "Rust development conventions using rustup, cargo clippy, cargo fmt, cargo-nextest, and rust-analyzer."
+    ---
+
+    # Rust Development Rules
+
+    ## Toolchain and Dependencies
+
+    - Manage Rust toolchains and components with `rustup`.
+    - Manage crate dependencies in `Cargo.toml` and preserve `Cargo.lock` for binaries/applications.
+
+    ## Formatting and Linting
+
+    - Format with `cargo fmt` (preferred line length: 100 characters).
+    - Lint with `cargo clippy` (and fix warnings rather than silencing them unnecessarily).
+    - Rely on `rust-analyzer` with Clippy checks for editor diagnostics and import organization.
+
+    ## Testing
+
+    - Run tests with `cargo nextest run` (`cargo-nextest`), never `cargo test` (except doc-tests with `cargo test --doc` when needed).
+
+    ## Best Practices
+
+    - Prefer idiomatic ownership, borrowing, and explicit error handling (`Result` / `Option`) over `unwrap()` / `expect()` in production code.
+    - Keep modules focused, readable, and free of unnecessary `unsafe` blocks.

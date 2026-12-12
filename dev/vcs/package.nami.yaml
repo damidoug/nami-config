@@ -1,0 +1,56 @@
+packages:
+  - nixpkgs:gitMinimal
+  - nixpkgs:jujutsu
+
+files:
+  ~/.gitconfig:
+    user: &identity
+      name: damidoug
+      email: contact@damidoug.dev
+
+  ~/.jjconfig.toml:
+    user: *identity
+    aliases:
+      sync:
+        - util
+        - exec
+        - "--"
+        - sh
+        - "-c"
+        - "jj git fetch && jj rebase -b @ -d 'trunk()' --skip-emptied"
+
+  ~/.agents/rules/vcs.md: |
+    ---
+    trigger: always_on
+    description: "Version control conventions using Jujutsu (jj) as primary VCS with gitMinimal fallback."
+    ---
+
+    # Version Control Rules
+
+    - Use Jujutsu (`jj`) as the primary VCS for history and working-copy management. Git commands are allowed for simple tasks or as a fallback when `jj` has no suitable equivalent.
+    - Use `jj status`, `jj log`, `jj diff`, and `jj show` to inspect repository state.
+
+    ## Changes
+
+    - There is no staging area. Changes are automatically tracked.
+    - Use `jj describe -m "message"` to describe the current change.
+    - Use `jj new` to start a new change.
+    - Use `jj commit -m "message"` to describe and finalize the current change, then start a new working-copy change.
+    - Keep changes small, logically separated, and meaningfully described.
+
+    ## Bookmarks and Remotes
+
+    - Bookmarks do not automatically follow new commits.
+    - Before pushing, explicitly point the bookmark to the intended revision.
+    - After `jj commit -m`, use `jj bookmark set <name> -r @-` when the committed revision is the parent of the new working copy.
+    - Use `jj sync` (configured alias for `jj git fetch && jj rebase -b @ -d 'trunk()' --skip-emptied`) to fetch and rebase onto `trunk()`.
+    - Use `jj git fetch` to fetch remote changes.
+    - Use `jj git push` to push changes.
+    - Never use `git push`, `git pull`, `git rebase`, `git checkout`, or `git reset`.
+
+    ## Workflow
+
+    - Inspect the repository with `jj status` and `jj log` before making changes.
+    - Review changes with `jj diff` before committing or pushing.
+    - Keep unrelated work in separate changes.
+    - Never abandon or rewrite existing changes without understanding their impact.

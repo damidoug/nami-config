@@ -1,0 +1,79 @@
+packages:
+  - nixpkgs:lua55Packages.lua
+  - nixpkgs:lua55Packages.busted
+  - nixpkgs:lua-language-server
+
+files:
+  ~/.config/zed/settings.json:
+    auto_install_extensions:
+      lua: true
+    languages:
+      Lua:
+        formatter:
+          language_server:
+            name: lua-language-server
+        inlay_hints:
+          enabled: true
+          show_other_hints: true
+          show_parameter_hints: true
+          show_type_hints: true
+    lsp:
+      lua-language-server:
+        settings:
+          Lua:
+            format:
+              enable: true
+            hint:
+              enable: true
+            runtime:
+              version: "Lua 5.5"
+            workspace:
+              checkThirdParty: false
+
+  ~/.agents/rules/lua.md: |
+    ---
+    trigger: glob
+    globs: "**/*.lua, **/*.rockspec"
+    description: "Lua 5.5 development conventions using Lua Language Server (LuaLS) and Busted."
+    ---
+
+    # Lua Development Rules
+
+    ## Runtime and Dependencies
+
+    - Target Lua 5.5.
+    - Use the nami/nixpkgs-provided Lua 5.5 interpreter (`lua55Packages.lua`) and packages.
+    - Never download or install another Lua runtime manually.
+    - Use Busted (`lua55Packages.busted`) for unit and integration testing.
+    - Keep dependencies managed through nami/nixpkgs.
+
+    ## Formatting and Style
+
+    - Use Lua Language Server (`lua-language-server`) for formatting.
+    - Follow consistent indentation and naming conventions.
+    - Prefer readable, idiomatic Lua code.
+    - Avoid unnecessary global variables.
+    - Use `local` variables and functions by default.
+    - Keep modules focused and independently testable.
+
+    ## Type Checking and Language Server
+
+    - Use Lua Language Server for diagnostics and code intelligence.
+    - Add EmmyLua / LuaCATS annotations when they improve type inference.
+    - Document public module interfaces and function parameters.
+    - Avoid suppressing diagnostics without a valid reason.
+
+    ## Testing
+
+    - Use Busted (`busted`) for tests.
+    - Keep tests organized under `spec/`.
+    - Test edge cases and expected error conditions.
+    - Run the relevant test suite after modifying functionality.
+
+    ## Best Practices
+
+    - Prefer standard Lua libraries when possible.
+    - Use `require` for module imports.
+    - Handle errors explicitly.
+    - Avoid unnecessary abstractions and premature optimization.
+    - Respect Lua 5.5 compatibility.

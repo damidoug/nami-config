@@ -1,0 +1,66 @@
+packages:
+  - nixpkgs:air
+  - nixpkgs:delve
+  - nixpkgs:go
+  - nixpkgs:gofumpt
+  - nixpkgs:golangci-lint
+  - nixpkgs:gopls
+
+env:
+  GOPATH: $HOME/Developer/.go
+  GOTELEMETRY: off
+
+files:
+  ~/.config/zed/settings.json:
+    auto_install_extensions:
+      golangci-lint: true
+    languages:
+      Go:
+        language_servers:
+          - gopls
+          - golangci-lint
+    lsp:
+      golangci-lint:
+        initialization_options:
+          command:
+            - golangci-lint
+            - run
+            - --output.json.path
+            - stdout
+            - --show-stats=false
+            - --output.text.path=
+      gopls:
+        binary:
+          path: gopls
+        initialization_options:
+          gofumpt: true
+
+  ~/.agents/rules/go.md: |
+    ---
+    trigger: glob
+    globs: "**/*.go, **/go.mod, **/go.sum"
+    description: "Go development conventions using gofumpt, golangci-lint, gopls, Delve (dlv), and air."
+    ---
+
+    # Go Development Rules
+
+    ## Environment and Tooling
+
+    - Use the nami/nixpkgs-provided Go toolchain; `GOPATH` is `~/Developer/.go` and `GOTELEMETRY` is `off`.
+    - Manage modules with `go mod tidy`, `go get`, and `go.mod` / `go.sum`.
+    - Use `gopls` for language server diagnostics and refactoring.
+    - Use `dlv` (Delve) for debugging.
+    - Use `air` for hot reload during development, configured via `.air.toml`.
+
+    ## Formatting and Linting
+
+    - Format Go code with `gofumpt` (`gofumpt -w .`), not plain `gofmt`.
+    - Lint with `golangci-lint run`.
+    - Fix linter warnings instead of suppressing them unless there is a clear, documented reason.
+
+    ## Testing and Best Practices
+
+    - Run tests with `go test ./...` (and `-race` when verifying concurrent code).
+    - Handle errors explicitly; wrap errors with context (`fmt.Errorf("...: %w", err)`).
+    - Prefer the standard library over unnecessary third-party dependencies.
+    - Keep packages small, idiomatic, and focused on clear interfaces.

@@ -1,0 +1,6 @@
+packages:
+  - github:shiolabs/nami-packages/packages/bat
+  - github:shiolabs/nami-packages/packages/starship
+  - nixpkgs:ffmpeg-full
+  - nixpkgs:fish:
+      login-shell: true

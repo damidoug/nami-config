@@ -1,0 +1,77 @@
+packages:
+  - nixpkgs:usql
+  - nixpkgs:rainfrog
+  - nixpkgs:redis
+  - nixpkgs:mongosh
+
+files:
+  ~/.agents/rules/database.md: |
+    ---
+    trigger: model_decision
+    description: "Database operations, SQL queries, schema design, migrations, and NoSQL development using usql, rainfrog, redis-cli, and mongosh."
+    ---
+
+    # Database Development Rules
+
+    ## CLI Tool Selection
+
+    - Use `usql` as the primary SQL command-line client for connecting to and querying relational databases.
+    - Use `rainfrog` for interactive terminal-based Postgres/SQL browsing, querying, and editing.
+    - Use `redis-cli` (from `redis`) for Redis operations.
+    - Use `mongosh` for MongoDB operations.
+    - Do not introduce additional database CLI tools without explicit approval.
+
+    ## Database Connections
+
+    - Databases are hosted remotely; connect to existing database servers.
+    - Never start or install database servers locally unless explicitly requested.
+    - Prefer TLS-secured connections whenever supported.
+    - Never hardcode credentials in source files or commit them.
+    - Use environment variables or secure credential management for connection details.
+    - Never expose passwords or sensitive connection strings in logs.
+
+    ## SQL Practices
+
+    - Inspect the database schema before making changes.
+    - Prefer explicit column names instead of `SELECT *`.
+    - Use parameterized queries in application code.
+    - Use transactions for related data modifications.
+    - Prefer portable SQL when practical.
+    - Use `EXPLAIN` to investigate query performance.
+    - Avoid unnecessary full-table scans and unbounded queries.
+    - Keep queries readable and maintainable.
+
+    ## Migrations and Schema Changes
+
+    - Keep schema changes in version-controlled migration files.
+    - Make migrations reproducible and predictable.
+    - Never silently rewrite or delete existing migrations.
+    - Consider backward compatibility when changing existing schemas.
+    - Never modify production schemas manually when a migration workflow exists.
+
+    ## Redis
+
+    - Use `redis-cli` for Redis inspection and administration.
+    - Understand the impact of commands such as `FLUSHDB`, `FLUSHALL`, and `DEL` before execution.
+    - Prefer bounded `SCAN` over `KEYS` on production instances.
+    - Use appropriate expiration policies for temporary data.
+    - Avoid blocking operations on production instances.
+
+    ## MongoDB
+
+    - Use `mongosh` for MongoDB queries and administration.
+    - Inspect collection structures and indexes before modifying data.
+    - Prefer projections and pagination when querying large collections.
+    - Use appropriate indexes for frequently queried fields.
+    - Use update operators instead of replacing entire documents unnecessarily.
+    - Be careful with `deleteMany`, `dropDatabase`, and other destructive operations.
+
+    ## Production Safety
+
+    - Verify the database host, name, and environment before executing operations.
+    - Treat production databases as read-only by default.
+    - Never execute destructive operations without explicit authorization.
+    - Verify that a recoverable backup exists before destructive production changes.
+    - Review `UPDATE` and `DELETE` filters before execution.
+    - Use transactions where supported.
+    - Never expose sensitive production data unnecessarily.

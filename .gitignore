@@ -1,0 +1,7 @@
+# This computer's own files, written by nami: not for the repo.
+/age.key
+/secrets.*
+/env.*
+/shell.*
+/login.*
+.DS_Store

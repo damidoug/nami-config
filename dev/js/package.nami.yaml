@@ -1,0 +1,86 @@
+packages:
+  - nixpkgs:biome
+  - nixpkgs:bun
+
+env:
+  DO_NOT_TRACK: "1"
+
+files:
+  ~/.config/zed/settings.json:
+    auto_install_extensions:
+      astro: true
+      biome: true
+      emmet: true
+      svelte: true
+      vue: true
+    languages:
+      Astro: &biome_language
+        code_actions_on_format:
+          source.fixAll.biome: true
+          source.organizeImports.biome: true
+        formatter:
+          language_server:
+            name: biome
+        preferred_line_length: 80
+      CSS:
+        code_actions_on_format:
+          source.fixAll.biome: true
+          source.organizeImports.biome: true
+        formatter:
+          language_server:
+            name: biome
+        preferred_line_length: 80
+        language_servers:
+          - tailwindcss-language-server
+          - biome
+          - "!vscode-css-language-server"
+          - "..."
+      GraphQL: *biome_language
+      HTML: *biome_language
+      JSON: *biome_language
+      JSONC: *biome_language
+      JSX: *biome_language
+      JavaScript: *biome_language
+      Svelte: *biome_language
+      TSX: *biome_language
+      TypeScript: *biome_language
+      Vue.js: *biome_language
+    lsp:
+      biome:
+        binary:
+          arguments:
+            - lsp-proxy
+        settings:
+          require_config_file: false
+
+  ~/.agents/rules/js.md: |
+    ---
+    trigger: glob
+    globs: "**/*.js, **/*.jsx, **/*.ts, **/*.tsx, **/*.mjs, **/*.cjs, **/*.astro, **/*.vue, **/*.svelte, **/*.css, **/package.json, **/biome.json, **/biome.jsonc"
+    description: "JavaScript, TypeScript, and web frontend conventions using Bun and Biome."
+    ---
+
+    # JavaScript / TypeScript Development Rules
+
+    ## Runtime and Package Management
+
+    - Use Bun exclusively; never use Node.js, npm, yarn, or pnpm.
+    - Use `bun install` to install dependencies.
+    - Use `bun add` and `bun remove` to manage dependencies.
+    - Use `bun run` to execute package scripts.
+    - Use `bun test` to run tests.
+    - Use `bunx` to execute package binaries.
+    - Keep `DO_NOT_TRACK=1` respected; do not enable telemetry.
+
+    ## Formatting and Linting
+
+    - Use Biome for all formatting, linting, and import organization (`biome check --write`).
+    - Never use Prettier, ESLint, or create their configuration files.
+    - Keep line length at 80 characters unless a project's `biome.json` specifies otherwise.
+    - `biome.json` / `biome.jsonc` is optional; Biome works without a config file.
+
+    ## Best Practices
+
+    - Prefer strict TypeScript types over `any` or unchecked casts.
+    - Prefer standard Web and Bun APIs when external dependencies are unnecessary.
+    - Keep modules clean, modular, and free of unused imports or dead code.

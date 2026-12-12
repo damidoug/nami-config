@@ -1,0 +1,9 @@
+packages:
+  - ./db
+  - ./go
+  - ./js
+  - ./lua
+  - ./py
+  - ./rust
+  - ./vcs
+  - ./zed

@@ -1,0 +1,83 @@
+packages:
+  - nixpkgs:python315
+  - nixpkgs:ruff
+  - nixpkgs:ty
+  - nixpkgs:uv
+
+files:
+  ~/.config/zed/settings.json:
+    languages:
+      Python:
+        code_actions_on_format:
+          source.fixAll.ruff: true
+          source.organizeImports.ruff: true
+        formatter:
+          language_server:
+            name: ruff
+        language_servers:
+          - ty
+          - "!basedpyright"
+          - "..."
+        preferred_line_length: 100
+    lsp:
+      ruff:
+        binary:
+          arguments:
+            - server
+      ty:
+        binary:
+          arguments:
+            - server
+
+  ~/.agents/rules/python.md: |
+    ---
+    trigger: glob
+    globs: "**/*.py, **/pyproject.toml"
+    description: "Python 3.15 development conventions using uv, Ruff, and ty."
+    ---
+
+    # Python Development Rules
+
+    ## Environment and Dependencies
+
+    - Use `uv` for all Python project and dependency management.
+    - Never use `pip`, `virtualenv`, `python -m venv`, `pyenv`, or `conda`.
+    - Use `uv add` and `uv remove` to manage dependencies.
+    - Use `uv sync` to synchronize project dependencies.
+    - Use `uv run` to execute Python scripts, tools, and tests.
+    - Use `uv lock` when intentionally updating the lockfile.
+    - Always preserve and commit `uv.lock` when the project uses it.
+    - Do not use `uv python install` or download Python interpreters.
+    - Use the nami/nixpkgs-provided Python 3.15 interpreter (`python315`).
+
+    ## Formatting and Linting
+
+    - Use Ruff for all formatting and linting.
+    - Format with `uv run ruff format` (or `ruff format`).
+    - Lint and automatically fix issues with `uv run ruff check --fix` (or `ruff check --fix`).
+    - Organize imports using Ruff.
+    - Never use Black, isort, Flake8, or Pylint.
+
+    ## Type Checking
+
+    - Use Astral's `ty` for static type checking.
+    - Run `uv run ty check` (or `ty check`).
+    - Never use mypy, Pyright, or basedpyright.
+    - Prefer explicit type annotations and accurate return types.
+    - Avoid unnecessary `Any` types and suppressions.
+
+    ## Project Configuration
+
+    - Use `pyproject.toml` as the central project and tool configuration.
+    - Keep the Ruff line length at 100 characters unless the project specifies otherwise.
+    - Respect existing project configurations and dependencies.
+    - Avoid introducing additional configuration files when an existing configuration supports the requirement.
+
+    ## Best Practices
+
+    - Prefer modern Python 3.15 features when appropriate.
+    - Use `pathlib` instead of `os.path` for filesystem operations.
+    - Use context managers for resources that require cleanup.
+    - Prefer standard-library solutions when external dependencies are unnecessary.
+    - Write readable, maintainable, and well-typed code.
+    - Avoid unnecessary abstractions and premature optimization.
