@@ -1,6 +1,7 @@
 packages:
-  - nixpkgs:biome
-  - nixpkgs:bun
+  - nixpkgs:
+      - biome
+      - bun
 
 env:
   DO_NOT_TRACK: "1"
@@ -13,6 +14,7 @@ files:
       emmet: true
       svelte: true
       vue: true
+      graphql: true
     languages:
       Astro: &biome_language
         code_actions_on_format:
@@ -39,7 +41,6 @@ files:
       HTML: *biome_language
       JSON: *biome_language
       JSONC: *biome_language
-      JSX: *biome_language
       JavaScript: *biome_language
       Svelte: *biome_language
       TSX: *biome_language
@@ -48,6 +49,7 @@ files:
     lsp:
       biome:
         binary:
+          path: "{program.biome}"
           arguments:
             - lsp-proxy
         settings:

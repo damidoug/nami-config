@@ -1,25 +1,23 @@
-name: apps
-
 packages:
-  - cask:vesktop
-  - cask:zen
-  - cask:bitwarden
-  - cask:whatsapp
-  - cask:caffeine
-  - cask:macpacker
-  - cask:ghostty
-  - cask:google-gemini
-  - cask:rclone-ui
-  - cask:llama-app
-  - cask:boosteroid
-  - cask:transmission
-  - cask:monitorcontrol
-  - cask:stats
-  - cask:iina
-  - cask:antigravity:
-      ~/.gemini/config/rules.json:
-        entries:
-          - path: ../../.agents/rules
+  - cask:
+      - vesktop
+      - zen
+      - bitwarden
+      - whatsapp
+      - caffeine
+      - macpacker
+      - ghostty
+      - google-gemini
+      - rclone-ui
+      - boosteroid
+      - transmission
+      - monitorcontrol
+      - stats
+      - iina
+      - wallpapermachine
+      - nikitabobko/tap/aerospace
+      - meta-quest-virtual-display
+      - kopuz-org/tap/kopuz
 
 env:
   SSH_AUTH_SOCK: $HOME/.bitwarden-ssh-agent.sock

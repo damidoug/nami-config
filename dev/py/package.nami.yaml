@@ -1,8 +1,9 @@
 packages:
-  - nixpkgs:python315
-  - nixpkgs:ruff
-  - nixpkgs:ty
-  - nixpkgs:uv
+  - nixpkgs:
+      - python315
+      - ruff
+      - ty
+      - uv
 
 files:
   ~/.config/zed/settings.json:
@@ -22,10 +23,12 @@ files:
     lsp:
       ruff:
         binary:
+          path: "{program.ruff}"
           arguments:
             - server
       ty:
         binary:
+          path: "{program.ty}"
           arguments:
             - server
 

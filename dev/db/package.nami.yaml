@@ -1,10 +1,15 @@
 packages:
-  - nixpkgs:usql
-  - nixpkgs:rainfrog
-  - nixpkgs:redis
-  - nixpkgs:mongosh
+  - nixpkgs:
+      - usql
+      - rainfrog
+      - redis
+      - mongosh
 
 files:
+  ~/.config/zed/settings.json:
+    auto_install_extensions:
+      sql: true
+
   ~/.agents/rules/database.md: |
     ---
     trigger: model_decision

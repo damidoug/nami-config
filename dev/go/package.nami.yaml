@@ -1,14 +1,16 @@
 packages:
-  - nixpkgs:air
-  - nixpkgs:delve
-  - nixpkgs:go
-  - nixpkgs:gofumpt
-  - nixpkgs:golangci-lint
-  - nixpkgs:gopls
+  - nixpkgs:
+      - air
+      - delve
+      - go
+      - gofumpt
+      - golangci-lint
+      - gopls
 
 env:
   GOPATH: $HOME/Developer/.go
   GOTELEMETRY: off
+  PATH: $HOME/Developer/.go/bin:$PATH
 
 files:
   ~/.config/zed/settings.json:
@@ -31,7 +33,7 @@ files:
             - --output.text.path=
       gopls:
         binary:
-          path: gopls
+          path: "{program.gopls}"
         initialization_options:
           gofumpt: true
 

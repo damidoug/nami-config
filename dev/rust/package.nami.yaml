@@ -1,9 +1,20 @@
 packages:
-  - nixpkgs:rustup
-  - nixpkgs:cargo-nextest
+  - nixpkgs:
+      - cargo
+      - cargo-nextest
+      - clippy
+      - rustc
+      - rustfmt
+      - rust-analyzer
 
 files:
+  ~/.cargo/config.toml:
+    http:
+      cainfo: /etc/ssl/cert.pem
+
   ~/.config/zed/settings.json:
+    auto_install_extensions:
+      toml: true
     languages:
       Rust:
         code_actions_on_format:
@@ -15,6 +26,8 @@ files:
         preferred_line_length: 100
     lsp:
       rust-analyzer:
+        binary:
+          path: "{program.rust-analyzer}"
         initialization_options:
           check:
             command: clippy

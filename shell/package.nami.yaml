@@ -1,6 +1,38 @@
 packages:
-  - github:shiolabs/nami-packages/packages/bat
-  - github:shiolabs/nami-packages/packages/starship
-  - nixpkgs:ffmpeg-full
-  - nixpkgs:fish:
-      login-shell: true
+  - cask:
+      - font-jetbrains-mono-nerd-font
+      - font-fira-code-nerd-font
+  - github:
+      - shiolabs/nami-packages/packages/bat
+      - shiolabs/nami-packages/packages/starship
+  - nixpkgs:
+      - ffmpeg-full
+      - fish:
+          login-shell: true # only applies on bash
+
+files:
+  ~/.config/zed/settings.json:
+    terminal:
+      shell:
+        with_arguments:
+          program: "{program.fish}"
+          args:
+            - --login
+      show_count_badge: true
+      font_family: FiraCode Nerd Font Mono
+
+shell:
+  zsh: |
+    case $- in
+      *i*)
+        if [[ -t 0 ]] && [ -z "${NAMI_LOGIN_SHELL:-}" ] && __nami_sh=$(command -v fish); then
+          export NAMI_LOGIN_SHELL=fish
+          if [[ -o login ]]; then
+            exec "$__nami_sh" -l
+          else
+            exec "$__nami_sh"
+          fi
+        fi
+        unset __nami_sh
+        ;;
+    esac

@@ -3,62 +3,74 @@
   "system": "aarch64-darwin",
   "catalog": {
     "channel": "nixos-unstable",
-    "release": "9215894a320d",
-    "sha256": "c7c0f8470bd79032903d309378d16190f2e4d7fe918cc8fa05aa4c0839b35fac"
+    "release": "1e69be93f906",
+    "sha256": "c777362463508e5a48b6f88e5c881195ea049d505c2fbd957920eef6e1e3e269"
   },
   "packages": {
     "air": {
       "name": "air-1.67.5",
       "paths": [
-        "/nix/store/i2gz26qjir1q366vk0rng34j02i8wkiv-air-1.67.5"
+        "/nix/store/hijnh6j3zyaa8p4jq975zbfpwf6z1b2v-air-1.67.5"
       ]
     },
     "bat": {
       "name": "bat-0.27.0",
       "paths": [
-        "/nix/store/w5f6wndx5dp7yz517f3cclahkvk31fab-bat-0.27.0"
+        "/nix/store/s65m52fb24fid850xxyfc89bx38l6kj4-bat-0.27.0"
       ]
     },
     "biome": {
-      "name": "biome-2.6.8",
+      "name": "biome-2.6.10",
       "paths": [
-        "/nix/store/qh0nwih4vy9d1zd8wk31bwq786w3plij-biome-2.6.8"
+        "/nix/store/sy3xymd4bb01b1apd78hb7ilyzzgfqnb-biome-2.6.10"
       ]
     },
     "bun": {
       "name": "bun-1.4.5",
       "paths": [
-        "/nix/store/dbgkzn46f0b4qj01qad65jcl39czzkvj-bun-1.4.5"
+        "/nix/store/df87wcak006a4yclzs08mds8al2g5jch-bun-1.4.5"
+      ]
+    },
+    "cargo": {
+      "name": "cargo-1.99.1",
+      "paths": [
+        "/nix/store/z8pcc7w0sanmnywxbqrclmiqjw80s68k-cargo-1.99.1"
       ]
     },
     "cargo-nextest": {
       "name": "cargo-nextest-0.9.151",
       "paths": [
-        "/nix/store/drmfgdj3pn0x8gfxhk7v7l6dckyshm7q-cargo-nextest-0.9.151"
+        "/nix/store/x91ilmcdm7srvzbwd0xmyyil3ipffami-cargo-nextest-0.9.151"
       ]
     },
     "cask:antigravity": {
-      "name": "cask:antigravity-2.38.0,4725664708952064",
+      "name": "cask:antigravity-2.42.0,6194469217894400",
       "paths": [
-        "/nix/store/bghzhxc6lhysj5r5s0a07wx3czinbags-cask-antigravity-2.38.0_4725664708952064"
+        "/nix/store/b289sv9rp45vf6m9hbm9v5qcj8z3ansl-cask-antigravity-2.42.0_6194469217894400"
+      ]
+    },
+    "cask:antigravity-cli": {
+      "name": "cask:antigravity-cli-1.6.2,5702762789470208",
+      "paths": [
+        "/nix/store/4n46avi3c5227yl7666p7jimy1snji3j-cask-antigravity-cli-1.6.2_5702762789470208"
       ]
     },
     "cask:bitwarden": {
-      "name": "cask:bitwarden-2026.11.0",
+      "name": "cask:bitwarden-2026.11.1",
       "paths": [
-        "/nix/store/zwvdg1wm1zlzilbm67yh03bijlqzwk6l-cask-bitwarden-2026.11.0"
+        "/nix/store/qm7xi1djghnp471ghj09frbga1jz2f0k-cask-bitwarden-2026.11.1"
       ]
     },
     "cask:boosteroid": {
-      "name": "cask:boosteroid-1.10.24",
+      "name": "cask:boosteroid-1.10.27",
       "paths": [
-        "/nix/store/s5g59g7k3naq5r6hp1ajyniz008lfhyr-cask-boosteroid-1.10.24"
+        "/nix/store/nwzjwvxgdxkv9ldj7s8ijlnpdxjba5b6-cask-boosteroid-1.10.27"
       ]
     },
     "cask:caffeine": {
       "name": "cask:caffeine-1.1.4",
       "paths": [
-        "/nix/store/rf3vr46cgcm46yn50xvfa8gcm2vzj96n-cask-caffeine-1.1.4"
+        "/nix/store/4zf8jdccqy3g5agwq4i2yiw5l9kysv4v-cask-caffeine-1.1.4"
       ]
     },
     "cask:font-fira-code-nerd-font": {
@@ -76,13 +88,13 @@
     "cask:ghostty": {
       "name": "cask:ghostty-1.4.0",
       "paths": [
-        "/nix/store/a7d0nxszvn8ws6kzmsmvxjnilh9b7ipj-cask-ghostty-1.4.0"
+        "/nix/store/225h2a81ny82inmp215f4yncp715w6iw-cask-ghostty-1.4.0"
       ]
     },
     "cask:google-gemini": {
-      "name": "cask:google-gemini-1.153.4.1690",
+      "name": "cask:google-gemini-1.156.8.1774",
       "paths": [
-        "/nix/store/bjac7mf197i3zin2zcav59y5k886s0wc-cask-google-gemini-1.153.4.1690"
+        "/nix/store/pbgxzh1vc5xdyj3ky55wjasa3hq8m37f-cask-google-gemini-1.156.8.1774"
       ]
     },
     "cask:iina": {
@@ -91,208 +103,267 @@
         "/nix/store/y2kw9zpjfiv6gyi3z7d1v704h2a5j0ky-cask-iina-1.5.2"
       ]
     },
-    "cask:llama-app": {
-      "name": "cask:llama-app-0.51.1",
+    "cask:kopuz-org/tap/kopuz": {
+      "name": "cask:kopuz-org/tap/kopuz-1.3.0",
       "paths": [
-        "/nix/store/kb5zm4ipiz3azr36kky7iviifq65dfnv-cask-llama-app-0.51.1"
+        "/nix/store/agzrap1aa2jnk1zddc5cj6ygx85spjxg-cask-kopuz-org_tap_kopuz-1.3.0"
+      ],
+      "rev": "94f5e8521a53137e23a0c145e723caa4e99c4bad"
+    },
+    "cask:llama-app": {
+      "name": "cask:llama-app-0.52.0",
+      "paths": [
+        "/nix/store/zrn4r8h9rhqqyfah7q45palpip8c4fqq-cask-llama-app-0.52.0"
       ]
     },
     "cask:macpacker": {
-      "name": "cask:macpacker-1.3.1",
+      "name": "cask:macpacker-1.4.0",
       "paths": [
-        "/nix/store/dxhsin4vm4hf9b16zg9zmqxmgwyh252v-cask-macpacker-1.3.1"
+        "/nix/store/m86agnj07nb2lwm9j85rlxg8rk0hi0qr-cask-macpacker-1.4.0"
+      ]
+    },
+    "cask:meta-quest-virtual-display": {
+      "name": "cask:meta-quest-virtual-display-119.0.0.2.108,29606997835629038",
+      "paths": [
+        "/nix/store/baqsav3wdvqnrx7cphrp8igq71f0m7zh-cask-meta-quest-virtual-display-119.0.0.2.108_29606997835629038"
       ]
     },
     "cask:monitorcontrol": {
       "name": "cask:monitorcontrol-4.4.0",
       "paths": [
-        "/nix/store/p183gqfqn3fcmf2n5xfz9nv2c5id4hkb-cask-monitorcontrol-4.4.0"
+        "/nix/store/nh2rwaddqlp3dqhkyapwvpzc78h6rsqy-cask-monitorcontrol-4.4.0"
+      ]
+    },
+    "cask:nikitabobko/tap/aerospace": {
+      "name": "cask:nikitabobko/tap/aerospace-0.22.2-Beta",
+      "paths": [
+        "/nix/store/gg71i8zs9dsamf89v79zh8xfcda2338v-cask-nikitabobko_tap_aerospace-0.22.2-Beta"
+      ],
+      "rev": "5fa4e4b787bdfaa9728e9d2c17cc844d4aa07532",
+      "inputs": [
+        "cask-file:a36e7722fe5069666b978effde4260388f3bc1426f45414b6158ef15b0dd7562"
+      ]
+    },
+    "cask:opencode-desktop": {
+      "name": "cask:opencode-desktop-2.6.7",
+      "paths": [
+        "/nix/store/wrfpzwdb7anqkdymxksdf2kkcp7wf34y-cask-opencode-desktop-2.6.7"
       ]
     },
     "cask:rclone-ui": {
-      "name": "cask:rclone-ui-3.7.7",
+      "name": "cask:rclone-ui-4.0.0",
       "paths": [
-        "/nix/store/98cd1n74z6jz6yi1yrccyn06451caa6k-cask-rclone-ui-3.7.7"
+        "/nix/store/dkgk37h4azh7n0z5qjw8zwr7yxlj0vlm-cask-rclone-ui-4.0.0"
       ]
     },
     "cask:stats": {
-      "name": "cask:stats-3.1.3",
+      "name": "cask:stats-3.1.4",
       "paths": [
-        "/nix/store/q2hvm73igfnlbbbb0xqqp7ybgvzgnsrh-cask-stats-3.1.3"
+        "/nix/store/5w1gb78l6n54ga2f0gcwmv31hw5w8023-cask-stats-3.1.4"
       ]
     },
     "cask:transmission": {
-      "name": "cask:transmission-4.1.4",
+      "name": "cask:transmission-4.1.5",
       "paths": [
-        "/nix/store/1m2h5bffbvsj9w6rwi76ibp7saqx7pyf-cask-transmission-4.1.4"
+        "/nix/store/x0dz72dnqkfvc4lvb2zaf1w7w1m687nb-cask-transmission-4.1.5"
       ]
     },
     "cask:vesktop": {
       "name": "cask:vesktop-1.7.2",
       "paths": [
-        "/nix/store/ri6s9iy9b1vr23dgjbg5imyim6r2pyli-cask-vesktop-1.7.2"
+        "/nix/store/21bhlxsvhdd77kijv404y4lg6sdnhpiy-cask-vesktop-1.7.2"
+      ]
+    },
+    "cask:wallpapermachine": {
+      "name": "cask:wallpapermachine-1.21.0",
+      "paths": [
+        "/nix/store/cfrmp0cvm2rn1myqxrdyfkhqj90zfl7r-cask-wallpapermachine-1.21.0"
       ]
     },
     "cask:whatsapp": {
-      "name": "cask:whatsapp-26.48.23",
+      "name": "cask:whatsapp-27.1.14",
       "paths": [
-        "/nix/store/4ly6r2f4d8rgg0wyg70j29d58m267jci-cask-whatsapp-26.48.23"
+        "/nix/store/8rppxia72qh566jw5nil0dl2wcj3ninm-cask-whatsapp-27.1.14"
       ]
     },
     "cask:zed": {
-      "name": "cask:zed-1.31.0",
+      "name": "cask:zed-1.33.0",
       "paths": [
-        "/nix/store/dlbk9kd4csx9brapwyfm9qvg38rrzndz-cask-zed-1.31.0"
+        "/nix/store/9kf0jkmv8xx39ih7pbjlwq4fwl75crgw-cask-zed-1.33.0"
       ]
     },
     "cask:zen": {
-      "name": "cask:zen-1.25.1b",
+      "name": "cask:zen-1.26b",
       "paths": [
-        "/nix/store/y6b3x5kva5vzrzwl9cxpd09inib9mcpl-cask-zen-1.25.1b"
+        "/nix/store/p72x48wr2s2r7gdjrvapp7074cy2y6fq-cask-zen-1.26b"
+      ]
+    },
+    "clippy": {
+      "name": "clippy-1.99.1",
+      "paths": [
+        "/nix/store/vssr8ggh5vwkc9wy06qfp7x3086k3a81-clippy-1.99.1"
       ]
     },
     "db": {
       "name": "db-5.3.28",
       "paths": [
-        "/nix/store/jqn655vcawf8qxp7bdii42d8k7k820i6-db-5.3.28-bin"
+        "/nix/store/69mz6i0qr6g7phjyrj9ic08asgx2vdvs-db-5.3.28-bin"
       ]
     },
     "delve": {
       "name": "delve-1.27.2",
       "paths": [
-        "/nix/store/zdpn59nhcxb53mvgzksqn7lwfwbbcw0z-delve-1.27.2"
+        "/nix/store/j54yv46940y7hbplhlkj5lb3nbf4v63c-delve-1.27.2"
       ]
     },
     "ffmpeg-full": {
       "name": "ffmpeg-full-9.0.2",
       "paths": [
-        "/nix/store/p6ray134kpyayqrcji4j9vd7nhx6cgwk-ffmpeg-full-9.0.2-bin"
+        "/nix/store/sr630756g53xmi2mplhj2mz6sbn3l3d7-ffmpeg-full-9.0.2-bin"
       ]
     },
     "fish": {
       "name": "fish-4.9.3",
       "paths": [
-        "/nix/store/b0g8qz1ckjxij8qymagmvzv7akhafpz8-fish-4.9.3"
+        "/nix/store/0871866lp7wqyxy3gz56r7kl1ywrh7wh-fish-4.9.3"
       ]
     },
     "gitMinimal": {
       "name": "git-minimal-2.56.1",
       "paths": [
-        "/nix/store/fc6pjx1fci03rhpp2c75x4pgz8zdjpgr-git-minimal-2.56.1"
+        "/nix/store/5g2mmnanq1zqyhws20vs3327x67hxd3h-git-minimal-2.56.1"
       ]
     },
     "go": {
       "name": "go-1.27.4",
       "paths": [
-        "/nix/store/qrmxnhas12vyy551rv07zcwi6w91jykx-go-1.27.4"
+        "/nix/store/kv03fz2kv2wg3g3829mqrihds313qysg-go-1.27.4"
       ]
     },
     "gofumpt": {
       "name": "gofumpt-0.12.0",
       "paths": [
-        "/nix/store/0pz49rss69fhvkccy473xnywljrpfx2v-gofumpt-0.12.0"
+        "/nix/store/fxys3c2dwr76s9hwwzhgwx45l5ks8zni-gofumpt-0.12.0"
       ]
     },
     "golangci-lint": {
       "name": "golangci-lint-2.16.0",
       "paths": [
-        "/nix/store/g5221kzp0qa4k0m3vbn1r95r7y008nak-golangci-lint-2.16.0"
+        "/nix/store/rp1wls0lr5b9fdrzd62ra6naqgxdm4pz-golangci-lint-2.16.0"
       ]
     },
     "gopls": {
       "name": "gopls-0.24.0",
       "paths": [
-        "/nix/store/8xacamcw39raahsm6kwppchx17dxq4p1-gopls-0.24.0"
+        "/nix/store/95dl8pay5zs8x467bdqhqkhlm1w25msl-gopls-0.24.0"
       ]
     },
     "jujutsu": {
       "name": "jujutsu-0.48.0",
       "paths": [
-        "/nix/store/r2wi3qlqcw03qbcw8wfvmz2xnbyzyalp-jujutsu-0.48.0"
+        "/nix/store/fl5mymhyr0w1qhmwv8q4kgqap235028i-jujutsu-0.48.0"
       ]
     },
     "lua-language-server": {
-      "name": "lua-language-server-3.19.2",
+      "name": "lua-language-server-3.19.4",
       "paths": [
-        "/nix/store/k2p381qni6lwfxbrm041b7jwcx1czc2a-lua-language-server-3.19.2"
+        "/nix/store/qb2dyrl9iyjg42z45a1x33lz4xdxj79d-lua-language-server-3.19.4"
       ]
     },
     "lua55Packages.busted": {
       "name": "lua5.5-busted-2.3.0-1",
       "paths": [
-        "/nix/store/qrh0z1bb8r465w4yvfmcfg8c944909l1-lua5.5-busted-2.3.0-1"
+        "/nix/store/p8v0cs60ddfsnylx2p9qmb7r04g5ql77-lua5.5-busted-2.3.0-1"
       ]
     },
     "lua55Packages.lua": {
       "name": "lua-5.5.1",
       "paths": [
-        "/nix/store/1j8x7h33477bgimvq35qmhq9q42wqrph-lua-5.5.1"
+        "/nix/store/05yhyz8gq35m6s8dwb144gwpsa7bj89f-lua-5.5.1"
       ]
     },
     "mongosh": {
-      "name": "mongosh-2.14.3",
+      "name": "mongosh-2.14.4",
       "paths": [
-        "/nix/store/5ifwirwl1sp8f2ydgw43pmfrmswbbiy5-mongosh-2.14.3"
+        "/nix/store/1z44sv10bis1plinyn7xd4nd2cncy5zk-mongosh-2.14.4"
+      ]
+    },
+    "opencode": {
+      "name": "opencode-2.5.1",
+      "paths": [
+        "/nix/store/qn40wa2djyzzr5km9faqm2frvkjsm61y-opencode-2.5.1"
       ]
     },
     "python315": {
       "name": "python3-3.15.2",
       "paths": [
-        "/nix/store/c06yyxp2r8sfc91c8hzhy18izwvfjj6d-python3-3.15.2"
+        "/nix/store/pqciyg8smxgv3kdvd65mvfnb43r7fm2n-python3-3.15.2"
       ]
     },
     "rainfrog": {
       "name": "rainfrog-0.4.7",
       "paths": [
-        "/nix/store/sf7l8jhg5pkvb877zsj2wxm01n7h9vly-rainfrog-0.4.7"
+        "/nix/store/cbaz5y7n2k2m46f3d9di8lkxn23f7xm0-rainfrog-0.4.7"
       ]
     },
     "redis": {
-      "name": "redis-8.12.1",
+      "name": "redis-8.12.2",
       "paths": [
-        "/nix/store/g4isxqp5b0jdbqannbz2jix5lg0c2f79-redis-8.12.1"
+        "/nix/store/mn1j5p21aahnvjc1vnmm7rixfs4mlhbw-redis-8.12.2"
       ]
     },
     "ruff": {
       "name": "ruff-0.17.4",
       "paths": [
-        "/nix/store/41azlwgrdxyn4arkvrb0pary4ax4dgyh-ruff-0.17.4"
+        "/nix/store/dcirvgpch7zsii761w5qhnjm0fc3vm7w-ruff-0.17.4"
       ]
     },
-    "rustup": {
-      "name": "rustup-1.29.3",
+    "rust-analyzer": {
+      "name": "rust-analyzer-2026-12-14",
       "paths": [
-        "/nix/store/b2q3h1wpyrbf1bvh7kv12gr66d33vxq6-rustup-1.29.3"
+        "/nix/store/h3p9xikhzj8186l4vxyvmvr86pp3v3kv-rust-analyzer-2026-12-14"
+      ]
+    },
+    "rustc": {
+      "name": "rustc-wrapper-1.99.1",
+      "paths": [
+        "/nix/store/i16nh2pndl6izb4fbpmdzk4qq0ngkpx7-rustc-wrapper-1.99.1"
+      ]
+    },
+    "rustfmt": {
+      "name": "rustfmt-1.99.1",
+      "paths": [
+        "/nix/store/p09n4k6q54fv87ba1k74zdgz6b1hcd78-rustfmt-1.99.1"
       ]
     },
     "starship": {
       "name": "starship-1.28.0",
       "paths": [
-        "/nix/store/08aa3yyzb9gy9rjmzxw7q0bsk5p2hyqa-starship-1.28.0"
+        "/nix/store/ihri70a3nj5dnrvj9iw4phlfm0sibxff-starship-1.28.0"
       ]
     },
     "ty": {
-      "name": "ty-1.1.0",
+      "name": "ty-1.4.0",
       "paths": [
-        "/nix/store/zsnranig0qf2iwwa8vqs6fnmbcddjp3r-ty-1.1.0"
+        "/nix/store/xkkhl46nmwkr5xz6pnhjmivzf383qhvy-ty-1.4.0"
       ]
     },
     "usql": {
       "name": "usql-0.21.6",
       "paths": [
-        "/nix/store/801h641bk1c5f53njl2y0x1fip614kgk-usql-0.21.6"
+        "/nix/store/nn98kdmdkbv0k7minlxixsz4rc1jj2nn-usql-0.21.6"
       ]
     },
     "uv": {
-      "name": "uv-0.13.10",
+      "name": "uv-0.13.13",
       "paths": [
-        "/nix/store/nzbvln2r35h4225i3s751iikgzwb99k1-uv-0.13.10"
+        "/nix/store/phsvmmgm5sjv9j59mkjp8i15b479aa5n-uv-0.13.13"
       ]
     },
     "zed": {
-      "name": "cask:zed-1.31.0",
+      "name": "cask:zed-1.33.0",
       "paths": [
-        "/nix/store/dlbk9kd4csx9brapwyfm9qvg38rrzndz-cask-zed-1.31.0"
+        "/nix/store/9kf0jkmv8xx39ih7pbjlwq4fwl75crgw-cask-zed-1.33.0"
       ]
     }
   },
@@ -303,6 +374,56 @@
     }
   },
   "downloads": {
+    "cask:antigravity": [
+      {
+        "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.42.0-6194469217894400/darwin-arm/Antigravity.dmg",
+        "sha256": "b09381027574fc6a62a7fe1c4ea626007212fbe8084797116469e3c7701f1f58"
+      },
+      {
+        "url": "cask:antigravity@2.42.0,6194469217894400",
+        "sha256": "045cb86cd9c33835cd2ea262bdc7d500a5094c9c49aca07e1727528768cf2808"
+      }
+    ],
+    "cask:antigravity-cli": [
+      {
+        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.2-5702762789470208/darwin-arm/cli_mac_arm64.tar.gz",
+        "sha256": "4efcdc73c64d8b4021f0eab2b448da902fad8d7398c632fc32de66964e82e59a"
+      },
+      {
+        "url": "cask:antigravity-cli@1.6.2,5702762789470208",
+        "sha256": "41a67824ee60c4b1c1e195209f5bb7b2a8ddbb0b7317d596523876c86e0e8af5"
+      }
+    ],
+    "cask:bitwarden": [
+      {
+        "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal.dmg",
+        "sha256": "102234b4408734c88aa42a2e9b7eb32f90ea02c3384b1a449a5c34872218b731"
+      },
+      {
+        "url": "cask:bitwarden@2026.11.1",
+        "sha256": "8205c2c66d05a92de00d03d692a211eddfa5b5d9f50542c557553fcc0234a08a"
+      }
+    ],
+    "cask:boosteroid": [
+      {
+        "url": "https://boosteroid.com/macos_ARM/installer/boosteroid-install-arm64.dmg",
+        "sha256": "81e751519d5277d33d3a5259a810641d3fa8a77009d97657c2eec2d6913348fe"
+      },
+      {
+        "url": "cask:boosteroid@1.10.27",
+        "sha256": "321d599fea9c11f0c803d97d53a533d7a580143859d5db57f28cd553f48e68b1"
+      }
+    ],
+    "cask:caffeine": [
+      {
+        "url": "https://github.com/IntelliScape/caffeine/releases/download/1.1.4/Caffeine.dmg",
+        "sha256": "1ad34c3299a0c866873c4feb432c3e11186375adb6f43c5f481ae9d46d06d723"
+      },
+      {
+        "url": "cask:caffeine@1.1.4",
+        "sha256": "4463db2fcf6b1087bd07c6beca15331c4879bd35e8b16a3d1911c69671b03ec4"
+      }
+    ],
     "cask:font-fira-code-nerd-font": [
       {
         "url": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/FiraCode.tar.xz",
@@ -310,7 +431,7 @@
       },
       {
         "url": "cask:font-fira-code-nerd-font@3.5.1",
-        "sha256": "e0e50cfd9bc8e1d69b1f9206b860b88e23eba8389df168719b6514b6018a9a6c"
+        "sha256": "16cece05ea80a43e7e9b3d2b6c93b9dbb0c49d1e3192235f56c851135d6f5d6f"
       }
     ],
     "cask:font-jetbrains-mono-nerd-font": [
@@ -320,7 +441,27 @@
       },
       {
         "url": "cask:font-jetbrains-mono-nerd-font@3.5.1",
-        "sha256": "b51c5e02f0733ba03ee3bd8d9905390e6c3c09e6dee91dc78cd627da95a78e16"
+        "sha256": "f8e199e38c87a46c9206efb91ede68c8d574778ab5002106bafaa89f436ef004"
+      }
+    ],
+    "cask:ghostty": [
+      {
+        "url": "https://release.files.ghostty.org/1.4.0/Ghostty.dmg",
+        "sha256": "3a02075dbd24318d778426af41dee5507d53ecc4578ede96912ec9ce6d18d3e8"
+      },
+      {
+        "url": "cask:ghostty@1.4.0",
+        "sha256": "f845a2f3737c7730b3614045bd1f583034d8e7c18b24cada228030c871539260"
+      }
+    ],
+    "cask:google-gemini": [
+      {
+        "url": "https://dl.google.com/release2/j33ro/release/Gemini.dmg",
+        "sha256": "57632d127f70e740dc6d94cd3814388b297c54290bc9b1d75474f909ab9c16dd"
+      },
+      {
+        "url": "cask:google-gemini@1.156.8.1774",
+        "sha256": "d6111bf7fb1a874cfe226958c9145fff824857ceabfeba1d5eaf219b2933f845"
       }
     ],
     "cask:iina": [
@@ -330,17 +471,167 @@
       },
       {
         "url": "cask:iina@1.5.2",
-        "sha256": "7793daedf57f1472f7013f2e06bbe5f6fd09ec1206f140e6f4b715418966fd64"
+        "sha256": "a2a1f2d6dd8d7a36ba63d802184a8b0011936b3349ad5023446e59bda1584bfe"
+      }
+    ],
+    "cask:kopuz-org/tap/kopuz": [
+      {
+        "url": "https://github.com/Kopuz-org/kopuz/releases/download/v1.3.0/Kopuz_1.3.0_aarch64.dmg",
+        "sha256": "ddca2380fb52bcf82db2d283c6518a4c9f4fb93abe7487fccc6e7f65a9b19c14"
+      },
+      {
+        "url": "cask:kopuz-org/tap/kopuz@1.3.0",
+        "sha256": "7b26e191b418aefd39e84202b8b11576872c7fe8713ce9ab5b8d61e7b86fc4a4"
+      }
+    ],
+    "cask:llama-app": [
+      {
+        "url": "https://github.com/ggml-org/Llama-macOS/releases/download/0.52.0/Llama.dmg",
+        "sha256": "1afaa907e7ddf2f2d722785e5169f41603617b7923c3e5b6062831735ab258c9"
+      },
+      {
+        "url": "cask:llama-app@0.52.0",
+        "sha256": "321cd709f7cd388fd772f2e998ebca8e9f0a55f71d7b2a3807af69a0d7668f9b"
+      }
+    ],
+    "cask:macpacker": [
+      {
+        "url": "https://github.com/sarensw/MacPacker/releases/download/v1.4.0/MacPacker_v1.4.0.zip",
+        "sha256": "3427070585a3aa1d63d42a06f6b4be2da134c30a30c974d379c7cabc039c7014"
+      },
+      {
+        "url": "cask:macpacker@1.4.0",
+        "sha256": "6dd4637d2bdef59a3c43ee2564feb9431206e430b1bb7b48f1c99afbd489b878"
+      }
+    ],
+    "cask:meta-quest-virtual-display": [
+      {
+        "url": "https://securecdn.oculus.com/binaries/download/?id=29606997835629038",
+        "sha256": "05d927249047b52032952d8ac41b2acc0bb0328ad64e5798ac10b97ad3ed2fec"
+      },
+      {
+        "url": "cask:meta-quest-virtual-display@119.0.0.2.108,29606997835629038",
+        "sha256": "fc23f6ad1ce9982c1d2649995eb2b2d4d46787567177b942ed6f99c3247ba710"
+      }
+    ],
+    "cask:monitorcontrol": [
+      {
+        "url": "https://github.com/MonitorControl/MonitorControl/releases/download/v4.4.0/MonitorControl.4.4.0.dmg",
+        "sha256": "e058da598b92f6ca674f4398c0b6fa49b3b5567ccfddccf6c6a5b23c5c625612"
+      },
+      {
+        "url": "cask:monitorcontrol@4.4.0",
+        "sha256": "85da28402e7c654e42b587cc75481ace17e69c48be657f87749eb0815d965539"
+      }
+    ],
+    "cask:nikitabobko/tap/aerospace": [
+      {
+        "url": "https://github.com/nikitabobko/AeroSpace/releases/download/v0.22.2-Beta/AeroSpace-v0.22.2-Beta.zip",
+        "sha256": "1fa3e3e2ba4c83d583eb82eeeb885d5d3ff2c44301b287df124e6abd928b35e4"
+      },
+      {
+        "url": "cask:nikitabobko/tap/aerospace@0.22.2-Beta",
+        "sha256": "4bde116cb0f10a7eb00eed52c55d7b2861e3359edb3073c73a2ca471ca0e193c"
+      }
+    ],
+    "cask:opencode-desktop": [
+      {
+        "url": "https://opencode.ai/files/bin/2.6.7/opencode-desktop-mac-arm64.dmg",
+        "sha256": "b2a4ae8edd7df5692b5a5550aed2f7fd7307be54ec7cff7daf91d3514c3afdb6"
+      },
+      {
+        "url": "cask:opencode-desktop@2.6.7",
+        "sha256": "cc307bc9348b413b6312d8958de16990cf2562a105db41a52bd87fb26b2006bd"
+      }
+    ],
+    "cask:rclone-ui": [
+      {
+        "url": "https://github.com/rclone/rclone-ui/releases/download/v4.0.0/Rclone-UI-macos-arm64.dmg",
+        "sha256": "22ccdac4323e682246921fb24c9be6b20eaebb31c02a8f13d0945812e4568249"
+      },
+      {
+        "url": "cask:rclone-ui@4.0.0",
+        "sha256": "275783e479c88ba64ea3764001297b64113072ed910ac641268b8fbbb288844f"
       }
     ],
     "cask:stats": [
       {
-        "url": "https://github.com/exelban/stats/releases/download/v3.1.3/Stats.dmg",
-        "sha256": "d281e65442b73df7fede2a23e9e181ac13a24e10f75063ebc7d02363b2ca4658"
+        "url": "https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg",
+        "sha256": "93351889ad1bb2525aa239840c2c53e7f2a2f2381b806e38e87e39b0bb7dce1f"
       },
       {
-        "url": "cask:stats@3.1.3",
-        "sha256": "2508cfe9e8b8fa05d26e02e895df992c833cf58b2631d211b6c5635505a48a32"
+        "url": "cask:stats@3.1.4",
+        "sha256": "0b5f07bef694111ae42ffb0e2cb18dc283de10d87144f6a30748c9e2966c1a5b"
+      }
+    ],
+    "cask:transmission": [
+      {
+        "url": "https://github.com/transmission/transmission/releases/download/4.1.5/Transmission-4.1.5.dmg",
+        "sha256": "84c012b4660c33a1b511f7e8cfce45192e7131f399ff4744de348ad922e50782"
+      },
+      {
+        "url": "cask:transmission@4.1.5",
+        "sha256": "6f35576ea5d5703fa2a9c1806f1f176fa9f1b43ea10593097eec2f6372dda313"
+      }
+    ],
+    "cask:vesktop": [
+      {
+        "url": "https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-1.7.2-universal.dmg",
+        "sha256": "a98c4f5f9d5ad5387558c27355ad684e9c4a221ec0e8068a62f782b11a3f0a06"
+      },
+      {
+        "url": "cask:vesktop@1.7.2",
+        "sha256": "1a7b692387412d7171a3fe51db3856b08b445e20528061804ffa9bf97c26c741"
+      }
+    ],
+    "cask:wallpapermachine": [
+      {
+        "url": "https://github.com/MMFoundation/WallpaperMachine/releases/download/v1.21.0/WallpaperMachine-1.21.0-arm64.dmg",
+        "sha256": "e810da7ea73506fe6cbee5e8d2977715565524a5db67d46df85beb0df0d0cf50"
+      },
+      {
+        "url": "cask:wallpapermachine@1.21.0",
+        "sha256": "6c05bd6345c9bd0526848098e25325902802e6cf6380521df3810c46f1b66d4b"
+      }
+    ],
+    "cask:whatsapp": [
+      {
+        "url": "https://web.whatsapp.com/desktop/mac_native/release/?version=2.27.1.14&extension=zip&configuration=Release&branch=master&is_buck=true",
+        "sha256": "55f6b26a7b04caa2ee6fe33d9ac5c19734ab22fa4251132765d2957cfce6c3ec"
+      },
+      {
+        "url": "cask:whatsapp@27.1.14",
+        "sha256": "337b6959343e8ceeccabf18d1f3bf1a26cdc8264bb5852d21cf28197c816c3fa"
+      }
+    ],
+    "cask:zed": [
+      {
+        "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.dmg",
+        "sha256": "5d80497d046a802b9b9f418a35a3ff6ff31ccb691bcbba4328a8f0168e626938"
+      },
+      {
+        "url": "cask:zed@1.33.0",
+        "sha256": "b4c394d04b67cdaa85a6f4c4f8eba0ffd993bf921e15ba5017c2ba7d6f9e3aab"
+      }
+    ],
+    "cask:zen": [
+      {
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen.macos-universal.dmg",
+        "sha256": "dabc7ceb98ad232485b9924512d90db8d83612dcdbbcc3395ae5431dda50b98f"
+      },
+      {
+        "url": "cask:zen@1.26b",
+        "sha256": "fb0773a877ffacbec30b39df3f8be6f9385a903ac62695ef35e4e0458b9220a5"
+      }
+    ],
+    "zed": [
+      {
+        "url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.dmg",
+        "sha256": "5d80497d046a802b9b9f418a35a3ff6ff31ccb691bcbba4328a8f0168e626938"
+      },
+      {
+        "url": "cask:zed@1.33.0",
+        "sha256": "b4c394d04b67cdaa85a6f4c4f8eba0ffd993bf921e15ba5017c2ba7d6f9e3aab"
       }
     ]
   }

@@ -1,0 +1,13 @@
+packages:
+  - nixpkgs:opencode
+  - cask:
+      - antigravity
+      - antigravity-cli
+      - opencode-desktop
+      - llama-app
+
+files:
+  ~/.config/zed/settings.json:
+    agent_servers:
+      antigravity-acp:
+        type: registry

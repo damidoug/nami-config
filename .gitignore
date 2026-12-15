@@ -1,5 +1,5 @@
 # This computer's own files, written by nami: not for the repo.
-/age.key
+/age.*
 /secrets.*
 /env.*
 /shell.*

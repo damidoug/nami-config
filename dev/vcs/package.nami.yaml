@@ -1,6 +1,7 @@
 packages:
-  - nixpkgs:gitMinimal
-  - nixpkgs:jujutsu
+  - nixpkgs:
+      - gitMinimal
+      - jujutsu
 
 files:
   ~/.gitconfig:
@@ -18,6 +19,18 @@ files:
         - sh
         - "-c"
         - "jj git fetch && jj rebase -b @ -d 'trunk()' --skip-emptied"
+
+  ~/.config/zed/settings.json:
+    auto_install_extensions:
+      git-firefly: true
+    git:
+      auto_fetch:
+        enabled: false
+      date_format: locale
+    git_panel:
+      file_icons: false
+      tree_view: false
+      starts_open: false
 
   ~/.agents/rules/vcs.md: |
     ---

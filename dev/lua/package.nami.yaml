@@ -1,7 +1,8 @@
 packages:
-  - nixpkgs:lua55Packages.lua
-  - nixpkgs:lua55Packages.busted
-  - nixpkgs:lua-language-server
+  - nixpkgs:
+      - lua55Packages.lua
+      - lua55Packages.busted
+      - lua-language-server
 
 files:
   ~/.config/zed/settings.json:
@@ -19,6 +20,8 @@ files:
           show_type_hints: true
     lsp:
       lua-language-server:
+        binary:
+          path: "{program.lua-language-server}"
         settings:
           Lua:
             format:
